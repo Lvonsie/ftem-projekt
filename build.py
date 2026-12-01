@@ -1655,6 +1655,13 @@ def home_html(datamap, lang):
      "it": {"t": "Scegli il tuo sport", "sub": "La pagina ti mostrerà poi sempre il tuo sport. Puoi cambiarlo in qualsiasi momento in alto a destra.", "later": "Più tardi", "note": "Salvato solo in questo browser"},
      "en": {"t": "Choose your sport", "sub": "The page will then always show your sport. You can change it at any time at the top right.", "later": "Later", "note": "Saved in this browser only"},
     }[lang]
+    # Kleiner Hinweis beim ersten Besuch (statt automatischer Tour)
+    _tour["hint"] = {
+     "de": {"t": "Neu hier?", "p": "Eine kurze Tour zeigt dir, wie die Seite funktioniert. Mit deiner Sportart ist sie beim nächsten Besuch gleich richtig eingestellt.", "ps": "Kurze Tour gefällig? Oder gleich deine Sportart wählen, wir merken sie uns.", "tour": "Tour starten", "pick": "Sportart wählen", "x": "schliessen"},
+     "fr": {"t": "Nouveau ici ?", "p": "Une courte visite te montre comment fonctionne la page. Avec ton sport, elle sera directement bien réglée à ta prochaine visite.", "ps": "Une courte visite ? Ou choisis directement ton sport, nous le retenons.", "tour": "Lancer la visite", "pick": "Choisir le sport", "x": "fermer"},
+     "it": {"t": "Nuovo qui?", "p": "Un breve tour ti mostra come funziona la pagina. Con il tuo sport sarà già impostata correttamente alla prossima visita.", "ps": "Un breve tour? Oppure scegli subito il tuo sport, lo memorizziamo.", "tour": "Avvia il tour", "pick": "Scegli lo sport", "x": "chiudi"},
+     "en": {"t": "New here?", "p": "A short tour shows you how the page works. With your sport chosen, it will be set up right on your next visit.", "ps": "Fancy a short tour? Or choose your sport right away, we'll remember it.", "tour": "Start tour", "pick": "Choose sport", "x": "close"},
+    }[lang]
     guide_tpl = ('<script type="application/json" id="tour-data">'
                  + json.dumps(_tour, ensure_ascii=False).replace("</", "<\\/") + '</script>')
     guide_btn = ('<button class="lang-ic-btn gd-btn" type="button" '
@@ -1966,6 +1973,26 @@ body{margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Ro
 .im-bar{display:flex;align-items:center;gap:10px;padding:calc(9px + env(safe-area-inset-top,0px)) 14px 9px;background:rgba(255,255,255,.95);color:var(--ink);border-bottom:1px solid var(--line)}
 .im-t{font-weight:800;font-size:13px;flex:1}
 .im-x{background:none;border:none;color:#98a1ad;font-size:17px;cursor:pointer;padding:2px 8px;line-height:1}
+.ft-hint{position:fixed;z-index:2147482500;width:min(300px,calc(100vw - 24px));background:#fff;color:#1d2630;border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.22);padding:12px 14px 14px;font-size:13px;line-height:1.45;animation:fthIn .35s ease}
+.ft-hint:before{content:"";position:absolute;width:14px;height:14px;background:inherit;transform:rotate(45deg);left:var(--ax,40px);margin-left:-7px}
+.ft-hint.below:before{top:-7px}.ft-hint.above:before{bottom:-7px}
+.ft-hint b{display:block;font-size:14px;margin:0 22px 2px 0}
+.ft-hint .fh-act{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.ft-hint .fh-act button{font:inherit;font-size:12.5px;font-weight:700;border-radius:999px;padding:6px 12px;cursor:pointer;border:1px solid #d5dbe2;background:#fff;color:#1d2630}
+.ft-hint .fh-act button.pri{background:#d52b1e;border-color:#d52b1e;color:#fff}
+.ft-hint .fh-x{position:absolute;top:6px;right:8px;border:0;background:none;color:#98a1ad;font-size:17px;line-height:1;padding:2px 6px;cursor:pointer}
+.ft-hint .fh-bar{position:absolute;left:14px;right:14px;bottom:6px;height:2px;border-radius:2px;background:#eef1f4;overflow:hidden}
+.ft-hint .fh-bar i{display:block;height:100%;width:100%;background:#d52b1e;transform-origin:left;animation:fthBar linear forwards;animation-duration:var(--dur,6s)}
+.ft-hint.paused .fh-bar i{animation-play-state:paused}
+.ft-hint .fh-s{display:none}
+@media (max-width:560px){.ft-hint .fh-l{display:none}.ft-hint .fh-s{display:inline}}
+@keyframes fthIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@keyframes fthBar{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+.gd-btn.fh-pulse{box-shadow:0 0 0 3px rgba(213,43,30,.35),0 4px 14px rgba(29,38,48,.10)}
+[data-theme="dark"] .ft-hint{background:#1d2633;color:#e6ebf1}
+[data-theme="dark"] .ft-hint .fh-act button{background:#1d2633;color:#e6ebf1;border-color:#3a4554}
+[data-theme="dark"] .ft-hint .fh-act button.pri{background:#d52b1e;border-color:#d52b1e;color:#fff}
+[data-theme="dark"] .ft-hint .fh-bar{background:#3a4554}
 .tour-dim{position:fixed;left:0;top:0;z-index:2147483000;width:100%;height:100%;pointer-events:auto;overflow:visible}
 .tour-ring{position:fixed;z-index:2147483001;border:2px solid #fff;border-radius:14px;box-shadow:0 0 0 4px rgba(213,43,30,.85);pointer-events:none;transition:all .25s ease}
 .tour-ring.sub{box-shadow:0 0 0 3px rgba(213,43,30,.55);border-style:dashed}
@@ -4446,17 +4473,58 @@ function sportPick(){
 }
 // Merken schon beim Start (nicht erst am Ende): wer die Tour mit Esc abbricht,
 // die Seite verlaesst oder in den Athlet:innen-Weg wechselt, soll sie nicht erneut sehen.
-function tourHome(){if(!TOUR)return;try{localStorage.setItem('ftem-guide','1');}catch(_){}tourShow(TOUR.steps,0,function(){if(sportPickDue())setTimeout(sportPick,250);});}
+function tourHome(){if(!TOUR)return;try{localStorage.setItem('ftem-guide','1');}catch(_){}tourShow(TOUR.steps,0,function(){var own=null;try{own=localStorage.getItem('ftem-sport');}catch(_){}if(!own&&!SPORT_VIA_LINK)setTimeout(sportPick,250);});}
+// Kleiner, nicht blockierender Hinweis (Sprechblase) an einem Element.
+// Verschwindet nach dur ms von selbst (Pause, solange Maus/Finger darauf),
+// mit x oder bei Klick irgendwo anders. opts: {anchor, t, p, ps, btns:[{l,pri,fn}], dur}
+var ftHintEl=null;
+function ftHintClose(){if(!ftHintEl)return;var h=ftHintEl;ftHintEl=null;clearTimeout(h.__tm);document.removeEventListener('pointerdown',h.__out,true);window.removeEventListener('resize',h.__pos);window.removeEventListener('scroll',h.__pos,true);if(h.__a)h.__a.classList.remove('fh-pulse');h.remove();}
+function ftHint(o){
+  ftHintClose();
+  var a=o.anchor;if(!a||!tourVis(a))return;
+  var h=document.createElement('div');h.className='ft-hint';h.setAttribute('role','status');
+  function e(x){var d=document.createElement('div');d.textContent=x;return d.innerHTML;}
+  h.innerHTML='<button type="button" class="fh-x" aria-label="'+e(o.x||'')+'">×</button><b>'+e(o.t)+'</b>'
+    +(o.ps?'<span class="fh-l">'+e(o.p)+'</span><span class="fh-s">'+e(o.ps)+'</span>':e(o.p))
+    +(o.btns&&o.btns.length?'<div class="fh-act">'+o.btns.map(function(b,i){return '<button type="button" data-i="'+i+'"'+(b.pri?' class="pri"':'')+'>'+e(b.l)+'</button>';}).join('')+'</div>':'')
+    +'<div class="fh-bar"><i></i></div>';
+  var dur=o.dur||6000;h.style.setProperty('--dur',dur+'ms');
+  document.body.appendChild(h);ftHintEl=h;h.__a=a;a.classList.add('fh-pulse');
+  h.__pos=function(){var r=a.getBoundingClientRect(),w=h.offsetWidth,hh=h.offsetHeight,cx=r.left+r.width/2;
+    var left=Math.max(12,Math.min(innerWidth-w-12,cx-w+40)),top=r.bottom+12,cls='below';
+    if(top+hh>innerHeight-8){top=r.top-12-hh;cls='above';}
+    h.classList.remove('below','above');h.classList.add(cls);h.style.left=left+'px';h.style.top=top+'px';
+    h.style.setProperty('--ax',Math.max(18,Math.min(w-18,cx-left))+'px');};
+  h.__pos();window.addEventListener('resize',h.__pos);window.addEventListener('scroll',h.__pos,true);
+  var left=dur,start=Date.now();
+  function arm(){start=Date.now();h.__tm=setTimeout(ftHintClose,left);}
+  function pause(){if(h.classList.contains('paused'))return;clearTimeout(h.__tm);left-=Date.now()-start;h.classList.add('paused');}
+  function resume(){if(!h.classList.contains('paused'))return;h.classList.remove('paused');arm();}
+  h.addEventListener('mouseenter',pause);h.addEventListener('mouseleave',resume);
+  h.addEventListener('touchstart',pause,{passive:true});h.addEventListener('focusin',pause);
+  arm();
+  h.querySelector('.fh-x').onclick=ftHintClose;
+  h.querySelectorAll('.fh-act button').forEach(function(btn){btn.onclick=function(){var f=o.btns[+btn.dataset.i].fn;ftHintClose();if(f)f();};});
+  h.__out=function(ev){if(!h.contains(ev.target)&&ev.target!==a)ftHintClose();};
+  setTimeout(function(){document.addEventListener('pointerdown',h.__out,true);},0);
+}
 function firstGuide(){
-  var b=document.querySelector('.gd-btn');if(b)b.addEventListener('click',function(){var m=document.querySelector('#home .lang-ic-menu');if(m)m.hidden=true;tourHome();});
+  var b=document.querySelector('.gd-btn');if(b)b.addEventListener('click',function(){var m=document.querySelector('#home .lang-ic-menu');if(m)m.hidden=true;ftHintClose();tourHome();});
   try{
-    if(!TOUR||location.hash||/[?&]pres=1/.test(location.search))return;
-    var tour=!localStorage.getItem('ftem-guide');
-    if(!tour&&!sportPickDue())return;
-    setTimeout(function(){if(location.hash||!im.hidden||tourEl)return;if(tour)tourHome();else sportPick();},900);
+    if(!TOUR||!TOUR.hint||location.hash||/[?&]pres=1/.test(location.search))return;
+    var newVisitor=!localStorage.getItem('ftem-guide'), pick=sportPickDue();
+    if(!newVisitor&&!pick)return;
+    // Statt automatischer Tour/Sportart-Wahl nur ein kleiner Hinweis (einmal pro Browser)
+    setTimeout(function(){
+      if(location.hash||!im.hidden||tourEl||document.querySelector('.spsel-bg'))return;
+      try{localStorage.setItem('ftem-guide','1');localStorage.setItem('ftem-sport-asked','1');}catch(_){}
+      var H=TOUR.hint;
+      ftHint({anchor:document.querySelector('#home .gd-btn'),t:H.t,p:H.p,ps:H.ps,x:H.x,dur:6000,
+        btns:[{l:H.tour,pri:true,fn:tourHome},{l:H.pick,fn:sportPick}]});
+    },900);
   }catch(_){}
 }
-// Coach-Hinweis beim ersten Oeffnen des Athlet:innen-Wegs
+// Coach-Hinweis beim ersten Oeffnen des Athlet:innen-Wegs (kleine Sprechblase, nicht blockierend)
 function coachTip(){
   try{
     if(!TOUR||localStorage.getItem('ftem-guide-aw')||/[?&]pres=1/.test(location.search))return;
@@ -4464,7 +4532,7 @@ function coachTip(){
       var c=document.querySelector('.steady');
       if(!location.hash||!tourVis(c)||tourEl||!im.hidden)return;
       try{localStorage.setItem('ftem-guide-aw','1');}catch(_){}
-      tourShow([TOUR.coach],0);
+      ftHint({anchor:c,t:TOUR.coach.h,p:TOUR.coach.p,x:(TOUR.hint||{}).x,dur:6000});
     },1200);
   }catch(_){}
 }
@@ -4638,7 +4706,7 @@ document.addEventListener('click',function(e){
   }
 });
 window.addEventListener('hashchange',route);
-route();firstGuide();coachTip();window.addEventListener('hashchange',function(){tourEnd();coachTip();});
+route();firstGuide();coachTip();window.addEventListener('hashchange',function(){tourEnd();ftHintClose();coachTip();});
 autoWV({});
 loadOverrides().then(map=>{applyOverrides(map);autoWV(map);sections.forEach(s=>{if(s.__clamp)s.__clamp();});});
 // Feedback -> direkt in Supabase speichern (kein Mailprogramm). Anonym oder mit Name/Verband/E-Mail.

@@ -261,6 +261,26 @@ body{margin:0;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Ro
 .im-bar{display:flex;align-items:center;gap:10px;padding:calc(9px + env(safe-area-inset-top,0px)) 14px 9px;background:rgba(255,255,255,.95);color:var(--ink);border-bottom:1px solid var(--line)}
 .im-t{font-weight:800;font-size:13px;flex:1}
 .im-x{background:none;border:none;color:#98a1ad;font-size:17px;cursor:pointer;padding:2px 8px;line-height:1}
+.ft-hint{position:fixed;z-index:2147482500;width:min(300px,calc(100vw - 24px));background:#fff;color:#1d2630;border-radius:14px;box-shadow:0 12px 32px rgba(0,0,0,.22);padding:12px 14px 14px;font-size:13px;line-height:1.45;animation:fthIn .35s ease}
+.ft-hint:before{content:"";position:absolute;width:14px;height:14px;background:inherit;transform:rotate(45deg);left:var(--ax,40px);margin-left:-7px}
+.ft-hint.below:before{top:-7px}.ft-hint.above:before{bottom:-7px}
+.ft-hint b{display:block;font-size:14px;margin:0 22px 2px 0}
+.ft-hint .fh-act{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.ft-hint .fh-act button{font:inherit;font-size:12.5px;font-weight:700;border-radius:999px;padding:6px 12px;cursor:pointer;border:1px solid #d5dbe2;background:#fff;color:#1d2630}
+.ft-hint .fh-act button.pri{background:#d52b1e;border-color:#d52b1e;color:#fff}
+.ft-hint .fh-x{position:absolute;top:6px;right:8px;border:0;background:none;color:#98a1ad;font-size:17px;line-height:1;padding:2px 6px;cursor:pointer}
+.ft-hint .fh-bar{position:absolute;left:14px;right:14px;bottom:6px;height:2px;border-radius:2px;background:#eef1f4;overflow:hidden}
+.ft-hint .fh-bar i{display:block;height:100%;width:100%;background:#d52b1e;transform-origin:left;animation:fthBar linear forwards;animation-duration:var(--dur,6s)}
+.ft-hint.paused .fh-bar i{animation-play-state:paused}
+.ft-hint .fh-s{display:none}
+@media (max-width:560px){.ft-hint .fh-l{display:none}.ft-hint .fh-s{display:inline}}
+@keyframes fthIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@keyframes fthBar{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+.gd-btn.fh-pulse{box-shadow:0 0 0 3px rgba(213,43,30,.35),0 4px 14px rgba(29,38,48,.10)}
+[data-theme="dark"] .ft-hint{background:#1d2633;color:#e6ebf1}
+[data-theme="dark"] .ft-hint .fh-act button{background:#1d2633;color:#e6ebf1;border-color:#3a4554}
+[data-theme="dark"] .ft-hint .fh-act button.pri{background:#d52b1e;border-color:#d52b1e;color:#fff}
+[data-theme="dark"] .ft-hint .fh-bar{background:#3a4554}
 .tour-dim{position:fixed;left:0;top:0;z-index:2147483000;width:100%;height:100%;pointer-events:auto;overflow:visible}
 .tour-ring{position:fixed;z-index:2147483001;border:2px solid #fff;border-radius:14px;box-shadow:0 0 0 4px rgba(213,43,30,.85);pointer-events:none;transition:all .25s ease}
 .tour-ring.sub{box-shadow:0 0 0 3px rgba(213,43,30,.55);border-style:dashed}
