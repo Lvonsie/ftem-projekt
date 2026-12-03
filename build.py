@@ -168,7 +168,7 @@ def esc(s): return html.escape(s, quote=True)
 FTEM = '<span class="fF">F</span><span class="fT">T</span><span class="fE">E</span><span class="fM">M</span>'
 
 # SC/ST/LT + optionale Nummer + optionaler Zusatz ("ST Nachwuchs:", "ST Elite:", "ST relève :")
-SC_RE = re.compile(r'^((?:SC|ST|LT)(?:\s?\d+[a-z]?)?(?:\s+[A-Za-zÀ-ÿ]{2,14})?)\s*[:.\)]\s*(.*)$', re.S)
+SC_RE = re.compile(r'^((?:SC|ST|LT|TB)(?:\s?\d+[a-z]?)?(?:\s+[A-Za-zÀ-ÿ]{2,14})?)\s*[:.\)]\s*(.*)$', re.S)
 def _badge(lbl):
     # LT = Leistungstest: eigene Farbe, damit SC und LT auf einen Blick unterscheidbar sind
     lbl = lbl.strip()
@@ -331,7 +331,7 @@ def _snow_zone_html(first, rest):
 # Mehrsatz-Fliesstext -> Stichpunkte (ein Satz = ein Bullet), mit Abkuerzungs-Schutz
 _ABBR = ["z.B.","z. B.","u.a.","u. a.","d.h.","d. h.","u.v.m.","o.ä.","u.ä.","ca.","bzw.",
          "inkl.","exkl.","max.","min.","Nr.","sek.","Sek.","Min.","Std.","etc.","usw.",
-         "evtl.","ggf.","vs.","engl.","env.","p.ex.","p. ex.","c.-à-d.","ecc.","Bsp."]
+         "evtl.","ggf.","vs.","engl.","env.","p.ex.","p. ex.","c.-à-d.","ecc.","Bsp.","versch.","bspw.","mind.","insb.","sog.","vgl.","spez.","allg.","resp.","e.g.","i.e.","p.es.","p. es.","cfr."]
 _SENT_SPLIT = re.compile(r'(?<=[.!?])\s+(?=[«"„(\[A-ZÄÖÜ0-9])')
 def split_sentences(text):
     t = text
@@ -2953,7 +2953,7 @@ function layApply(row,lay,mk){
 }
 // ---- Gemeinsamer Zellen-Renderer (Live-Seiten, Overrides UND Admin-Vorschau) ----
 function _esc(s){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));}
-const SC_RE=/^((?:SC|ST|LT)(?:\s?\d+[a-z]?)?(?:\s+[A-Za-zÀ-ÿ]{2,14})?)\s*[:.\)]\s*([\s\S]*)$/;
+const SC_RE=/^((?:SC|ST|LT|TB)(?:\s?\d+[a-z]?)?(?:\s+[A-Za-zÀ-ÿ]{2,14})?)\s*[:.\)]\s*([\s\S]*)$/;
 function _badge(l){l=l.trim();return '<span class="badge'+(/^LT(\b|\s?\d)/.test(l)?' lt':'')+'">'+_esc(l)+'</span>';}
 const SNOW_RE=/^(on|off)[\s-]?snow:?$/i;
 // ---- 1:1-Port von render_block / render_cell aus build.py ----
@@ -2982,7 +2982,7 @@ function _isBul(l){return _BUL.test((l||'').trim());}
 function _unbul(l){return (l||'').trim().replace(/^[•·‣\-–]+\s*/,'').trim();}
 const _ABBR=["z.B.","z. B.","u.a.","u. a.","d.h.","d. h.","u.v.m.","o.ä.","u.ä.","ca.","bzw.",
   "inkl.","exkl.","max.","min.","Nr.","sek.","Sek.","Min.","Std.","etc.","usw.",
-  "evtl.","ggf.","vs.","engl.","env.","p.ex.","p. ex.","c.-à-d.","ecc.","Bsp."];
+  "evtl.","ggf.","vs.","engl.","env.","p.ex.","p. ex.","c.-à-d.","ecc.","Bsp.","versch.","bspw.","mind.","insb.","sog.","vgl.","spez.","allg.","resp.","e.g.","i.e.","p.es.","p. es.","cfr."];
 function _splitSent(text){
   let t=text;
   _ABBR.forEach(a=>{t=t.split(a).join(a.replace(/\./g,'\u0000'));});

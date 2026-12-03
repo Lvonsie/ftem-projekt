@@ -1398,46 +1398,46 @@
    ],
    "rows": [
     {
-     "label": "Skills-Check (SC)",
+     "label": "Tool-Box (TB) Ernährung",
      "segs": [
       {
-       "v": "SC 1: Kinder schätzen, wie viel sie pro Training trinken sollten und überprüfen es (z.B. durch Markierungen an der Trinkflasche).\n\nSC 2: Kinder prüfen selbstständig, ob alle wichtigen Items dabei sind (Taschencheck).",
+       "v": "TB1: Kinder schätzen, wie viel sie pro Training trinken sollten und überprüfen es (z.B. durch Markierungen an der Trinkflasche).\n\nTB2: Kinder prüfen selbstständig, ob alle wichtigen Items dabei sind (Taschencheck).",
        "from": 0,
        "to": 2,
        "l": []
       },
       {
-       "v": "SC: Einen Tag bezüglich Ernährung dokumentieren und diskutieren: Essen, Trinken und Snacks.",
+       "v": "TB1: Einen Tag bezüglich Ernährung dokumentieren und diskutieren: Essen, Trinken und Snacks.",
        "from": 3,
        "to": 3,
        "l": []
       },
       {
-       "v": "SC: Selbständig eine Mahlzeit/Snack für vor, während und nach dem Training/Wettkampf zusammenstellen und diskutieren.",
+       "v": "TB1: Selbständig eine Mahlzeit/Snack für vor, während und nach dem Training/Wettkampf zusammenstellen und diskutieren.",
        "from": 4,
        "to": 4,
        "l": []
       },
       {
-       "v": "SC: Mit verschiedenen Snacks, Trinkstrategien oder Mahlzeiten vor/während/nach dem Training/Wettkampf experimentieren und individuell anpassen.",
+       "v": "TB1: Mit verschiedenen Snacks, Trinkstrategien oder Mahlzeiten vor/während/nach dem Training/Wettkampf experimentieren und individuell anpassen.",
        "from": 5,
        "to": 5,
        "l": []
       },
       {
-       "v": "SC 1: Ernährung und Hydration unter Wettkampfbedingungen testen (z.B. Gels, isotonische Getränke während Belastung).\n\nSC 2: Flüssigkeitsverlust, Energiebedarf und Regeneration dokumentieren und auswerten.",
+       "v": "TB1: Ernährung und Hydration unter Wettkampfbedingungen testen (z.B. Gels, isotonische Getränke während Belastung).\n\nTB2: Flüssigkeitsverlust, Energiebedarf und Regeneration dokumentieren und auswerten.",
        "from": 6,
        "to": 6,
        "l": []
       },
       {
-       "v": "SC: Etablierte Ernährungs- und Hydrationsstrategie für Training und Wettkampf.",
+       "v": "TB1: Etablierte Ernährungs- und Hydrationsstrategie für Training und Wettkampf.",
        "from": 7,
        "to": 8,
        "l": []
       },
       {
-       "v": "SC: Etablierte Ernährungs- und Hydrationsstrategie für Training und Wettkampf.",
+       "v": "TB1: Etablierte Ernährungs- und Hydrationsstrategie für Training und Wettkampf.",
        "from": 9,
        "to": 9,
        "l": []
@@ -1453,8 +1453,8 @@
        "to": 2,
        "l": [
         {
-         "text": "Ernährung",
-         "href": "https://snowsports.flink.host/s/nR9dtHwz/iframe/6a0ee6d8912098c4a807f708"
+         "text": "Ernährung im Schneesport",
+         "href": "https://snowsports.flink.host/s/OPgh1yzB"
         }
        ]
       },
@@ -1464,8 +1464,8 @@
        "to": 4,
        "l": [
         {
-         "text": "Ernährung",
-         "href": "https://snowsports.flink.host/s/nR9dtHwz/iframe/6a0ee6d8912098c4a807f708"
+         "text": "Ernährung im Schneesport",
+         "href": "https://snowsports.flink.host/s/OPgh1yzB"
         }
        ]
       },
@@ -1475,8 +1475,8 @@
        "to": 6,
        "l": [
         {
-         "text": "Ernährung",
-         "href": "https://snowsports.flink.host/s/nR9dtHwz/iframe/6a0ee6d8912098c4a807f708"
+         "text": "Ernährung im Schneesport",
+         "href": "https://snowsports.flink.host/s/OPgh1yzB"
         }
        ]
       },
@@ -1486,8 +1486,8 @@
        "to": 8,
        "l": [
         {
-         "text": "Ernährung",
-         "href": "https://snowsports.flink.host/s/nR9dtHwz/iframe/6a0ee6d8912098c4a807f708"
+         "text": "Ernährung im Schneesport",
+         "href": "https://snowsports.flink.host/s/OPgh1yzB"
         }
        ]
       },
@@ -1497,8 +1497,8 @@
        "to": 9,
        "l": [
         {
-         "text": "Ernährung",
-         "href": "https://snowsports.flink.host/s/nR9dtHwz/iframe/6a0ee6d8912098c4a807f708"
+         "text": "Ernährung im Schneesport",
+         "href": "https://snowsports.flink.host/s/OPgh1yzB"
         }
        ]
       }
@@ -1513,8 +1513,8 @@
        "to": 2,
        "l": [
         {
-         "text": "Ernährung",
-         "href": "https://snowsports.flink.host/s/nR9dtHwz/iframe/6a0ee6d8912098c4a807f708"
+         "text": "Ernährung im Schneesport",
+         "href": "https://snowsports.flink.host/s/OPgh1yzB"
         }
        ]
       },
@@ -1524,8 +1524,8 @@
        "to": 4,
        "l": [
         {
-         "text": "Ernährung",
-         "href": "https://snowsports.flink.host/s/nR9dtHwz/iframe/6a0ee6d8912098c4a807f708"
+         "text": "Ernährung im Schneesport",
+         "href": "https://snowsports.flink.host/s/OPgh1yzB"
         }
        ]
       },
@@ -1535,8 +1535,8 @@
        "to": 6,
        "l": [
         {
-         "text": "Ernährung",
-         "href": "https://snowsports.flink.host/s/nR9dtHwz/iframe/6a0ee6d8912098c4a807f708"
+         "text": "Ernährung im Schneesport",
+         "href": "https://snowsports.flink.host/s/OPgh1yzB"
         }
        ]
       },
@@ -1546,8 +1546,8 @@
        "to": 8,
        "l": [
         {
-         "text": "Ernährung",
-         "href": "https://snowsports.flink.host/s/nR9dtHwz/iframe/6a0ee6d8912098c4a807f708"
+         "text": "Ernährung im Schneesport",
+         "href": "https://snowsports.flink.host/s/OPgh1yzB"
         }
        ]
       },
@@ -1557,8 +1557,8 @@
        "to": 9,
        "l": [
         {
-         "text": "Ernährung",
-         "href": "https://snowsports.flink.host/s/nR9dtHwz/iframe/6a0ee6d8912098c4a807f708"
+         "text": "Ernährung im Schneesport",
+         "href": "https://snowsports.flink.host/s/OPgh1yzB"
         }
        ]
       }
@@ -1583,46 +1583,46 @@
    ],
    "rows": [
     {
-     "label": "Skills-Checks (SC) Ernährung",
+     "label": "Tool-Box (TB) Ernährung",
      "segs": [
       {
-       "v": "SC 1: Kinder schätzen, wie viel sie pro Training trinken sollten und überprüfen es (z.B. durch Markierungen an der Trinkflasche).\nSC 2: Kinder prüfen selbstständig, ob alle wichtigen Items dabei sind (Taschencheck).",
+       "v": "TB1: Kinder schätzen, wie viel sie pro Training trinken sollten und überprüfen es (z.B. durch Markierungen an der Trinkflasche).\nTB2: Kinder prüfen selbstständig, ob alle wichtigen Items dabei sind (Taschencheck).",
        "from": 0,
        "to": 2,
        "l": []
       },
       {
-       "v": "SC: Einen Tag bezüglich Ernährung dokumentieren und diskutieren: Essen, Trinken und Snacks.",
+       "v": "TB1: Einen Tag bezüglich Ernährung dokumentieren und diskutieren: Essen, Trinken und Snacks.",
        "from": 3,
        "to": 3,
        "l": []
       },
       {
-       "v": "SC: Selbständig eine Mahlzeit/Snack für vor, während und nach dem Training/Wettkampf zusammenstellen und diskutieren.",
+       "v": "TB1: Selbständig eine Mahlzeit/Snack für vor, während und nach dem Training/Wettkampf zusammenstellen und diskutieren.",
        "from": 4,
        "to": 4,
        "l": []
       },
       {
-       "v": "SC: Mit verschiedenen Snacks, Trinkstrategien oder Mahlzeiten vor/während/nach dem Training/Wettkampf experimentieren und individuell anpassen.",
+       "v": "TB1: Mit verschiedenen Snacks, Trinkstrategien oder Mahlzeiten vor/während/nach dem Training/Wettkampf experimentieren und individuell anpassen.",
        "from": 5,
        "to": 5,
        "l": []
       },
       {
-       "v": "SC 1: Ernährung und Hydration unter Wettkampfbedingungen testen (z.B. Gels, isotonische Getränke während Belastung).\nSC 2: Flüssigkeitsverlust, Energiebedarf und Regeneration dokumentieren und auswerten.",
+       "v": "TB1: Ernährung und Hydration unter Wettkampfbedingungen testen (z.B. Gels, isotonische Getränke während Belastung).\nTB2: Flüssigkeitsverlust, Energiebedarf und Regeneration dokumentieren und auswerten.",
        "from": 6,
        "to": 6,
        "l": []
       },
       {
-       "v": "SC: Etablierte Ernährungs- und Hydrationsstrategie für Training und Wettkampf.",
+       "v": "TB1: Etablierte Ernährungs- und Hydrationsstrategie für Training und Wettkampf.",
        "from": 7,
        "to": 8,
        "l": []
       },
       {
-       "v": "SC: Etablierte Ernährungs- und Hydrationsstrategie für Training und Wettkampf.",
+       "v": "TB1: Etablierte Ernährungs- und Hydrationsstrategie für Training und Wettkampf.",
        "from": 9,
        "to": 9,
        "l": []
@@ -1636,31 +1636,56 @@
        "v": "Ziel\nFörderung gesunder Gewohnheiten im Alltag. Eltern einbinden mit Tipps oder Workshops.\n\nSportaschen-Checkliste implementieren\nWasserflasche, Snackbox und Wechselkleidung.\n\nBewusste Snack- und Trinkpausen im Training einbauen\nErklärungen geben (pro h Training = 500 ml Wasser oder verdünnter Saft)\n\nKochen im Team\nGemeinsame Snack-Zubereitung oder Kochkurse.",
        "from": 0,
        "to": 2,
-       "l": []
+       "l": [
+        {
+         "text": "Ernährung im Schneesport",
+         "href": "https://snowsports.flink.host/s/OPgh1yzB"
+        }
+       ]
       },
       {
        "v": "Ziel\nGrundverständnis für ausgewogene Ernährung. Förderung gesunder Gewohnheiten im Alltag. Verbindung zwischen Ernährung, Energie für Sport und Schule.\n\nAusgewogene Ernährung\n½ Gemüse/Obst, ¼ Kohlenhydrate, ¼ Eiweiss bei jeder Mahlzeit.\n\nTrinken\nWasser als Hauptgetränk, ca. 1,5–2 l täglich, mehr bei Training.\n\nRegelmässige Mahlzeiten\nFrühstück, Mittagessen, Abendessen und 2 gesunde Snacks (z.B. Obst, Nüsse).\n\nVorbereitung\nSnacks und Wasserflasche zum Training mitbringen.",
        "from": 3,
        "to": 4,
-       "l": []
+       "l": [
+        {
+         "text": "Ernährung im Schneesport",
+         "href": "https://snowsports.flink.host/s/OPgh1yzB"
+        }
+       ]
       },
       {
        "v": "Ziel\nBewusstheit und Anpassung stärken Verständnis für Makronährstoffe (Kohlenhydrate, Eiweiss, Fett) und Flüssigkeitsbedarf vertiefen.\n\nVor dem Training\n1–2h vorher ca. 500 ml Wasser trinken. Bei Hitze oder viel Salzverlust leicht salzige Getränke verwenden (1x Prise Salz).\n\nWährend des Trainings\nAlle 15–20' 150–200 ml trinken, >1h Belastung zusätzliche Kohlenhydrate beigeben (z.B. verdünnte Fruchtsäfte, kohlenhydratreiche Getränke).\n\nNach dem Training\n0.5-1 l Flüssigkeit innerhalb von 30'. Bei intensiven Belastungen Proteinshake, Recovery-Drink, Elektrolytgetränke oder leicht salziges Wasser verwenden.",
        "from": 5,
        "to": 6,
-       "l": []
+       "l": [
+        {
+         "text": "Ernährung im Schneesport",
+         "href": "https://snowsports.flink.host/s/OPgh1yzB"
+        }
+       ]
       },
       {
        "v": "Optimierung und Individualisierung\nFortgeschrittenes Wissen über Mikronährstoffe (Vitamine, Mineralstoffe) und deren Rolle für die Leistung.",
        "from": 7,
        "to": 8,
-       "l": []
+       "l": [
+        {
+         "text": "Ernährung im Schneesport",
+         "href": "https://snowsports.flink.host/s/OPgh1yzB"
+        }
+       ]
       },
       {
        "v": "Optimierung und Individualisierung\nFortgeschrittenes Wissen über Mikronährstoffe (Vitamine, Mineralstoffe) und deren Rolle für die Leistung.",
        "from": 9,
        "to": 9,
-       "l": []
+       "l": [
+        {
+         "text": "Ernährung im Schneesport",
+         "href": "https://snowsports.flink.host/s/OPgh1yzB"
+        }
+       ]
       }
      ]
     },
@@ -1671,31 +1696,56 @@
        "v": "Ziel\nFörderung gesunder Gewohnheiten im Alltag. Eltern einbinden mit Tipps oder Workshops.\n\nSportaschen-Checkliste implementieren\nWasserflasche, Snackbox und Wechselkleidung.\n\nBewusste Snack- und Trinkpausen im Training einbauen\nErklärungen geben (pro h Training = 500 ml Wasser oder verdünnter Saft)\n\nKochen im Team\nGemeinsame Snack-Zubereitung oder Kochkurse.",
        "from": 0,
        "to": 2,
-       "l": []
+       "l": [
+        {
+         "text": "Ernährung im Schneesport",
+         "href": "https://snowsports.flink.host/s/OPgh1yzB"
+        }
+       ]
       },
       {
        "v": "Ziel\nGrundverständnis für ausgewogene Ernährung. Förderung gesunder Gewohnheiten im Alltag. Verbindung zwischen Ernährung, Energie für Sport und Schule.\n\nAusgewogene Ernährung\n½ Gemüse/Obst, ¼ Kohlenhydrate, ¼ Eiweiss bei jeder Mahlzeit.\n\nTrinken\nWasser als Hauptgetränk, ca. 1,5–2 l täglich, mehr bei Training.\n\nRegelmässige Mahlzeiten\nFrühstück, Mittagessen, Abendessen und 2 gesunde Snacks (z.B. Obst, Nüsse).\n\nVorbereitung\nSnacks und Wasserflasche zum Training mitbringen.",
        "from": 3,
        "to": 4,
-       "l": []
+       "l": [
+        {
+         "text": "Ernährung im Schneesport",
+         "href": "https://snowsports.flink.host/s/OPgh1yzB"
+        }
+       ]
       },
       {
        "v": "Vor dem Training\n2–3h vorher: Kohlenhydratreiche, leicht verdauliche Mahlzeit (z.B. Vollkornbrot mit Honig). 30' vorher: Kleiner Snack (z.B. Banane)\n\nWährend des Trainings (>1h Belastung)\n30–60 g Kohlenhydrate pro h (z.B. Energieriegel, Trockenfrüchte)\n\nNach dem Training\nInnerhalb von 30': Snack mit Kohlenhydraten und Eiweiss (z. B. Joghurt mit Obst, Milchshake).\n\nHauptmahlzeit: Ausgewogen mit Kohlenhydraten (z.B. Reis, Nudeln), Eiweiss (z. B. Huhn, Linsen) und Gemüse.",
        "from": 5,
        "to": 6,
-       "l": []
+       "l": [
+        {
+         "text": "Ernährung im Schneesport",
+         "href": "https://snowsports.flink.host/s/OPgh1yzB"
+        }
+       ]
       },
       {
        "v": "Optimierung und Individualisierung\nFortgeschrittenes Wissen über Mikronährstoffe (Vitamine, Mineralstoffe) und deren Rolle für die Leistung.",
        "from": 7,
        "to": 8,
-       "l": []
+       "l": [
+        {
+         "text": "Ernährung im Schneesport",
+         "href": "https://snowsports.flink.host/s/OPgh1yzB"
+        }
+       ]
       },
       {
        "v": "Optimierung und Individualisierung\nFortgeschrittenes Wissen über Mikronährstoffe (Vitamine, Mineralstoffe) und deren Rolle für die Leistung.",
        "from": 9,
        "to": 9,
-       "l": []
+       "l": [
+        {
+         "text": "Ernährung im Schneesport",
+         "href": "https://snowsports.flink.host/s/OPgh1yzB"
+        }
+       ]
       }
      ]
     }
@@ -1708,7 +1758,6 @@
    "group": "Sport & Athlet:in",
    "sports": [
     "ski-alpin",
-    "skicross",
     "snowboard-alpin",
     "snowboard-cross"
    ],
@@ -1789,6 +1838,175 @@
       },
       {
        "v": "Ziele Off-Snow: Aufbau von Schnelligkeit, Schnell-und Explosivkraft. Umsetzen der Grundlagenausdauer in intensiven Intervallformen, Balance zwischen Erholung und Belastung.\n\nInhalt Off-Snow: Sprintformen, Plyometrie (Sprungformen, tiefe Wiederholungszahl), Kraftaufbau (hohe Gewichte, mittlere bis tiefe Wiederholungszahlen) Intervallläufe und Grundlagenausdauer, Regenerationsphasen gezielt einbauen.\n\nZiele On-Snow: Technik in versch. Gelände und Kurssetzungen anwenden.\n\nInhalt On-Snow: Vermehrt Variation in die Kurssetzung bringen, damit das Erworbene nun angewendet werden kann. Das Schulefahren ist ein zentraler Bestandteil des Trainings, vor allem im Ein- und Ausfahren.",
+       "from": 9,
+       "to": 9,
+       "l": []
+      }
+     ]
+    },
+    {
+     "label": "Vorwettkampfphase (VWP): Nov",
+     "segs": [
+      {
+       "v": "Bewegungs- und Spielgrundformen entwickeln\nUmfangreich, vielseitig und herausfordernd",
+       "from": 0,
+       "to": 1,
+       "l": []
+      },
+      {
+       "v": "Ziele Off-Snow: Belastungsverträglichkeit erhalten.\n\nInhalt Off-Snow: Spielerisches/Erhaltendes Training mit Fokus auf Koordination, Kraft und Ausdauer.\n\nZiele On-Snow: Grundtechnik stabilisieren in Kurssetzungen und im Freifahren.\n\nInhalt On-Snow: Gezielte Kurssetzungen, spielerische technische Übungen und Freifahren.",
+       "from": 2,
+       "to": 2,
+       "l": []
+      },
+      {
+       "v": "Ziele Off-Snow: Erhaltung der Schnell- und Explosivkraft. Nutzung des Schneetrainings zur koordinativen Umsetzung der konditionellen Fähigkeiten. Gesund und mental stark bleiben.\n\nInhalt Off-Snow: Schneetraining mit hohem Umfang an Trainingsläufen. Wettkampf-Simulationen. Fokus auf Coolness und Präzision.\n\nZiele On-Snow: Rennläufe simulieren, taktische Massnahmen präzisieren.\n\nInhalt On-Snow: Rennläufe simulieren mit Zeitmessung, Vollkombi, umstecken.",
+       "from": 3,
+       "to": 6,
+       "l": []
+      },
+      {
+       "v": "Ziele Off-Snow: Erhaltung der Schnell- und Explosivkraft. Nutzung des Schneetrainings zur koordinativen Umsetzung der konditionellen Fähigkeiten. Gesund und mental stark bleiben.\n\nInhalt Off-Snow: Schneetraining mit hohem Umfang an Trainingsläufen. Wettkampf-Simulationen. Fokus auf Coolness und Präzision. Grundlagenausdauer zur Regeneration. Erhaltungstraining im Krafttraining.\n\nZiele On-Snow: Rennläufe simulieren, taktische Massnahmen präzisieren.\n\nInhalt On-Snow: Rennläufe simulieren mit Zeitmessung, Vollkombi, umstecken.",
+       "from": 7,
+       "to": 8,
+       "l": []
+      },
+      {
+       "v": "Ziele Off-Snow: Erhaltung der Schnell- und Explosivkraft. Nutzung des Schneetrainings zur koordinativen Umsetzung der konditionellen Fähigkeiten. Gesund und mental stark bleiben.\n\nInhalt Off-Snow: Schneetraining mit hohem Umfang an Trainingsläufen. Wettkampf-Simulationen. Fokus auf Coolness und Präzision. Grundlagenausdauer zur Regeneration. Erhaltungstraining im Krafttraining.\n\nZiele On-Snow: Rennläufe simulieren, taktische Massnahmen präzisieren.\n\nInhalt On-Snow: Rennläufe simulieren mit Zeitmessung, Vollkombi, umstecken.",
+       "from": 9,
+       "to": 9,
+       "l": []
+      }
+     ]
+    },
+    {
+     "label": "Wettkampfphase (WP): Dez-Apr",
+     "segs": [
+      {
+       "v": "Bewegungs- und Spielgrundformen entwickeln\nUmfangreich, vielseitig und herausfordernd",
+       "from": 0,
+       "to": 1,
+       "l": []
+      },
+      {
+       "v": "Ziele Off-Snow: Belastungsverträglichkeit erhalten.\n\nInhalt Off-Snow: Spielerisches/Erhaltendes Training mit Fokus auf Koordination, Kraft und Ausdauer.\n\nZiele On-Snow: Grundtechnik stabilisieren in zum Teil wettkampfspezifischen Kurssetzungen und im Freifahren.\n\nInhalt On-Snow: Gezielte Kurssetzungen, spielerische technische Übungen und Freifahren.",
+       "from": 2,
+       "to": 2,
+       "l": []
+      },
+      {
+       "v": "Ziele Off-Snow: Wettkämpfe steuern das Training. Priorisierung der Wettkämpfe (wichtig, mittel, unwichtig). Trainingsblöcke mit Blick auf die Erholung einplanen, Kraft- und Schnelligkeitstraining beibehalten, Erholung und Belastung ausbalancieren.\n\nInhalt Off-Snow: Gezielte Wettkampfvorbereitung. Kraft- und Schnelligkeitstraining. Klare Regenerationsphasen.\n\nZiele On-Snow: Einfahren bei Wettkämpfen nützen, für technische Stabilität. Performen bei Wettkämpfen.\n\nInhalt On-Snow: Gezielt trainieren auf dem Schnee, zwischen dem Wettkämpfen, Mut haben für Pause, Mut haben fürs trainieren.",
+       "from": 3,
+       "to": 6,
+       "l": []
+      },
+      {
+       "v": "Ziele Off-Snow: Wettkämpfe steuern das Training. Priorisierung der Wettkämpfe (wichtig, mittel, unwichtig). Trainingsblöcke mit Blick auf die Erholung einplanen, Kraft- und Schnelligkeitstraining beibehalten, Erholung und Belastung ausbalancieren.\n\nInhalt Off-Snow: Gezielte Wettkampfvorbereitung. Kraft- und Schnelligkeitstraining. Klare Regenerationsphasen.\n\nZiele On-Snow: Einfahren bei Wettkämpfen nützen, für technische Stabilität. Performen bei Wettkämpfen.\n\nInhalt On-Snow: Gezielt trainieren auf dem Schnee, zwischen dem Wettkämpfen, Mut haben für Pause, Mut haben fürs trainieren.",
+       "from": 7,
+       "to": 7,
+       "l": []
+      },
+      {
+       "v": "Ziele Off-Snow: Wettkämpfe steuern das Training. Priorisierung der Wettkämpfe (wichtig, mittel, unwichtig). Trainingsblöcke mit Blick auf die Erholung einplanen, Kraft- und Schnelligkeitstraining beibehalten, Erholung und Belastung ausbalancieren.\n\nInhalt Off-Snow: Gezielte Wettkampfvorbereitung. Kraft- und Schnelligkeitstraining. Klare Regenerationsphasen.\n\nZiele On-Snow: Einfahren bei Wettkämpfen nützen, für technische Stabilität. Performen bei Wettkämpfen.\n\nInhalt On-Snow: Gezielt trainieren auf dem Schnee, zwischen dem Wettkämpfen, Mut haben für Pause, Mut haben fürs trainieren",
+       "from": 8,
+       "to": 8,
+       "l": []
+      },
+      {
+       "v": "Ziele Off-Snow: Wettkämpfe steuern das Training. Priorisierung der Wettkämpfe (wichtig, mittel, unwichtig). Trainingsblöcke mit Blick auf die Erholung einplanen, Kraft- und Schnelligkeitstraining beibehalten, Erholung und Belastung ausbalancieren.\n\nInhalt Off-Snow: Gezielte Wettkampfvorbereitung. Kraft- und Schnelligkeitstraining. Klare Regenerationsphasen.\n\nZiele On-Snow: Einfahren bei Wettkämpfen nützen, für technische Stabilität. Performen bei Wettkämpfen.\n\nInhalt On-Snow: Gezielt trainieren auf dem Schnee, zwischen dem Wettkämpfen, Mut haben für Pause, Mut haben fürs trainieren.",
+       "from": 9,
+       "to": 9,
+       "l": []
+      }
+     ]
+    }
+   ],
+   "label": "Alpin & Cross (4)"
+  },
+  {
+   "id": "makro-skicross",
+   "title": "Makroplanung",
+   "group": "Sport & Athlet:in",
+   "sports": [
+    "skicross"
+   ],
+   "rows": [
+    {
+     "label": "Vorbereitungsphase 1 (VP1): Mitte Mai-Aug",
+     "segs": [
+      {
+       "v": "Bewegungs- und Spielgrundformen entwickeln\nUmfangreich, vielseitig und herausfordernd",
+       "from": 0,
+       "to": 1,
+       "l": []
+      },
+      {
+       "v": "Ziele Off-Snow: Belastungsverträglichkeit aufbauen.\n\nInhalt Off-Snow: Abwechslungsreiches Training mit Fokus auf Koordination und Kraft. Spielerische Ausdauereinheiten (Laufen, Fahrrad, Inline).\n\nZiele On-Snow: Grundtechnik stabilisieren im Freifahren\n\nInhalt On-Snow: Freifahren, gezielte und spielerische technische Übungen",
+       "from": 2,
+       "to": 2,
+       "l": []
+      },
+      {
+       "v": "Ziele Off-Snow: Schaffung einer kräftigen und widerstandsfähigen Muskulatur. Aufbau einer guten aeroben Grundlage. Koordinative Fähigkeiten fördern. Variation von Trainingsmethoden.\n\nInhalt Off-Snow: Kraftausdauer (leichte Gewichte, hohe Wiederholungszahl), Muskelaufbau (moderate Gewichte, ca. zehn Wiederholungen), Plyometrie (hohe Wiederholungszahl). Lange, lockere Ausdauereinheiten (Laufen, Fahrrad, Inline). Abwechslungsreiches Training mit Fokus auf Koordination, Kraft und Ausdauer.\n\nZiele On-Snow: Grundtechnik automatisieren im Freifahren und in Kurssetzungen mit Hilfsmitteln transferieren.\n\nInhalt On-Snow: Schulefahren im Freifahren, gezielte technische Übungen, Dialog und gemeinsamer roter Faden definieren, technische Übungen in Kurssetzungen transferieren.",
+       "from": 3,
+       "to": 6,
+       "l": []
+      },
+      {
+       "v": "Ziele Off-Snow: Muskulatur stark und widerstandsfähig machen. Langhanteltechnik verbessern. Aufbau einer guten aeroben Grundlage. Koordinative Fähigkeiten fördern. Variation von Trainingsmethoden.\n\nInhalt Off-Snow: Kraftausdauer (leichte Gewichte, hohe Wiederholungszahl), Muskelaufbau (moderate Gewichte, ca. zehn Wiederholungen), gegen Ende dieser Phase Maximalkrafttraining. Plyometrie (hohe Wiederholungszahl). Lange, lockere Ausdauereinheiten (Fahrrad, Laufen, Inline). Abwechslungsreiches Training mit Fokus auf Koordination, Kraft und Ausdauer.\n\nZiele On-Snow: Grundtechnik automatisieren im Freifahren und in Kurssetzungen mit Hilfsmitteln transferieren.\n\nInhalt On-Snow: Schulefahren im Freifahren , gezielte technische Übungen, Dialog und gemeinsamer roter Faden definieren, technische Übungen in Kurssetzungen transferieren.",
+       "from": 7,
+       "to": 8,
+       "l": []
+      },
+      {
+       "v": "Ziele Off-Snow: Muskulatur stark und widerstandsfähig machen. Langhanteltechnik verbessern. Aufbau einer guten aeroben Grundlage. Koordinative Fähigkeiten fördern. Variation von Trainingsmethoden.\n\nInhalt Off-Snow: Kraftausdauer (leichte Gewichte, hohe Wiederholungszahl), Muskelaufbau (moderate Gewichte, ca. zehn Wiederholungen), gegen Ende dieser Phase Maximalkrafttraining. Plyometrie (hohe Wiederholungszahl). Lange, lockere Ausdauereinheiten (Fahrrad, Laufen, Inline). Abwechslungsreiches Training mit Fokus auf Koordination, Kraft und Ausdauer.\n\nZiele On-Snow: Grundtechnik automatisieren im Freifahren und in Kurssetzungen mit Hilfsmitteln transferieren.\n\nInhalt On-Snow: Schulefahren im Freifahren , gezielte technische Übungen, Dialog und gemeinsamer roter Faden definieren, technische Übungen in Kurssetzungen transferieren.",
+       "from": 9,
+       "to": 9,
+       "l": []
+      }
+     ]
+    },
+    {
+     "label": "Vorbereitungsphase 2 (VP2): Sept-Okt",
+     "segs": [
+      {
+       "v": "Bewegungs- und Spielgrundformen entwickeln\nUmfangreich, vielseitig und herausfordernd",
+       "from": 0,
+       "to": 1,
+       "l": []
+      },
+      {
+       "v": "Ziele Off-Snow: Belastungsverträglichkeit aufbauen.\n\nInhalt Off-Snow: Abwechslungsreiches Training mit Fokus auf Koordination und Kraft. Spielerische Ausdauereinheiten (Laufen, Fahrrad, Inline).\n\nZiele On-Snow: Grundtechnik stabilisieren im Freifahren und in einfachen Kurssetzungen.\n\nInhalt On-Snow: Freifahren, gezielte und spielerische technische Übungen.",
+       "from": 2,
+       "to": 2,
+       "l": []
+      },
+      {
+       "v": "Ziele Off-Snow: Aufbau von Schnelligkeit, Schnell-und Explosivkraft. Umsetzen der Grundlagenausdauer in intensiven Intervallformen, Balance zwischen Erholung und Belastung.\n\nInhalt Off-Snow: Sprintformen, Plyometrie (Sprungformen, tiefe Wiederholungszahl), Kraftaufbau (mittlere bis tiefe Wiederholungszahlen) Intervallläufe und Grundlagenausdauer,   Regenerationsphasen gezielt einbauen.\n\nZiele On-Snow: Technik in versch. Gelände und Kurssetzungen anwenden.\n\nInhalt On-Snow: Vermehrt Variation in die Kurssetzung bringen, damit das Erworbene nun angewendet werden kann. Das Schulefahren ist ein zentraler Bestandteil des Trainings, vor allem im Ein- und Ausfahren. RS-/Speedtrainings vor allem zu Beginn des Schneetrainings.",
+       "from": 3,
+       "to": 3,
+       "l": []
+      },
+      {
+       "v": "Ziele Off-Snow: Aufbau von Schnelligkeit, Schnell-und Explosivkraft. Umsetzen der Grundlagenausdauer in intensiven Intervallformen, Balance zwischen Erholung und Belastung.\n\nInhalt Off-Snow: Sprintformen, Plyometrie (Sprungformen, tiefe Wiederholungszahl), Kraftaufbau (mittlere bis hohe Gewichte, mittlere bis tiefe Wiederholungszahlen) Intervallläufe und Grundlagenausdauer,   Regenerationsphasen gezielt einbauen.\n\nZiele On-Snow: Technik in versch. Gelände und Kurssetzungen anwenden.\n\nInhalt On-Snow: Vermehrt Variation in die Kurssetzung bringen, damit das Erworbene nun angewendet werden kann. Das Schulefahren ist ein zentraler Bestandteil des Trainings, vor allem im Ein- und Ausfahren. RS-/Speedtrainings vor allem zu Beginn des Schneetrainings.",
+       "from": 4,
+       "to": 4,
+       "l": []
+      },
+      {
+       "v": "Ziele Off-Snow: Aufbau von Schnelligkeit, Schnell-und Explosivkraft. Umsetzen der Grundlagenausdauer in intensiven Intervallformen, Balance zwischen Erholung und Belastung.\n\nInhalt Off-Snow: Sprintformen, Plyometrie (Sprungformen, tiefe Wiederholungszahl), Maximalkraftaufbau (hohe bis maximale Gewichte, mittlere bis tiefe Wiederholungszahlen) Intervallläufe und Grundlagenausdauer,   Regenerationsphasen gezielt einbauen.\n\nZiele On-Snow: Technik in versch. Gelände und Kurssetzungen anwenden.\n\nInhalt On-Snow: Vermehrt Variation in die Kurssetzung bringen, damit das Erworbene nun angewendet werden kann. Das Schulefahren ist ein zentraler Bestandteil des Trainings, vor allem im Ein- und Ausfahren. RS-/Speedtrainings vor allem zu Beginn des Schneetrainings.",
+       "from": 5,
+       "to": 6,
+       "l": []
+      },
+      {
+       "v": "Ziele Off-Snow: Aufbau von Schnelligkeit, Schnell-und Explosivkraft. Umsetzen der Grundlagenausdauer in intensiven Intervallformen, Balance zwischen Erholung und Belastung.\n\nInhalt Off-Snow: Sprintformen, Plyometrie (Sprungformen, tiefe Wiederholungszahl), Kraftaufbau (hohe Gewichte, mittlere bis tiefe Wiederholungszahlen) Intervallläufe und Grundlagenausdauer, Regenerationsphasen gezielt einbauen.\n\nZiele On-Snow: Technik in versch. Gelände und Kurssetzungen anwenden.\n\nInhalt On-Snow: Vermehrt Variation in die Kurssetzung bringen, damit das Erworbene nun angewendet werden kann. Das Schulefahren ist ein zentraler Bestandteil des Trainings, vor allem im Ein- und Ausfahren. RS-/Speedtrainings vor allem zu Beginn des Schneetrainings.",
+       "from": 7,
+       "to": 8,
+       "l": []
+      },
+      {
+       "v": "Ziele Off-Snow: Aufbau von Schnelligkeit, Schnell-und Explosivkraft. Umsetzen der Grundlagenausdauer in intensiven Intervallformen, Balance zwischen Erholung und Belastung.\n\nInhalt Off-Snow: Sprintformen, Plyometrie (Sprungformen, tiefe Wiederholungszahl), Kraftaufbau (hohe Gewichte, mittlere bis tiefe Wiederholungszahlen) Intervallläufe und Grundlagenausdauer, Regenerationsphasen gezielt einbauen.\n\nZiele On-Snow: Technik in versch. Gelände und Kurssetzungen anwenden.\n\nInhalt On-Snow: Vermehrt Variation in die Kurssetzung bringen, damit das Erworbene nun angewendet werden kann. Das Schulefahren ist ein zentraler Bestandteil des Trainings, vor allem im Ein- und Ausfahren. RS-/Speedtrainings vor allem zu Beginn des Schneetrainings.",
        "from": 9,
        "to": 9,
        "l": []
