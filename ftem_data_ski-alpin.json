@@ -2153,7 +2153,7 @@
        "l": [],
        "dl": [
         {
-         "title": "Skills-Check F1–T2 · Auswertungsbüchlein",
+         "title": "Skills-Check Off-Snow F1–T2 · Auswertungsbüchlein",
          "chips": [
           "F1",
           "F2",
@@ -2161,17 +2161,41 @@
           "T1",
           "T2"
          ],
-         "desc": "Ein Büchlein pro Athlet:in: alle Skills-Checks von Foundation 1 bis Talent 2 – geordnet nach Off-Snow, On-Snow und Mental, mit Ampelbewertung für 4 Folgechecks pro Stufe und QR-Codes zu Videos und Kriterien auf LernFlink.",
+         "desc": "Ein Büchlein pro Athlet:in: alle Off-Snow-Skills-Checks (Kraft, Ausdauer, Mobilität, Schnelligkeit) von Foundation 1 bis Talent 2 – mit Ampelbewertung für 4 Folgechecks pro Stufe und QR-Codes zu Videos und Kriterien auf LernFlink.",
          "files": [
           {
            "label": "Büchlein-Druckvorlage",
-           "hint": "A4 quer, beidseitig drucken (Wenden an der kurzen Kante), in der Mitte falten → A5-Heft · PDF, 2.3 MB",
-           "href": "assets/docs/Swiss-Ski_Skills-Check_F1-T2_Buechlein-Druckvorlage.pdf"
+           "hint": "A4 quer, beidseitig drucken (Wenden an der kurzen Kante), in der Mitte falten → A5-Heft · PDF, 1.2 MB (auf Deutsch)",
+           "href": "assets/docs/Swiss-Ski_Skills-Check_Off-Snow_F1-T2_Buechlein-Druckvorlage.pdf"
           },
           {
            "label": "Vorlage zum digitalen Ausfüllen",
-           "hint": "20 Seiten A5 in normaler Reihenfolge – am Bildschirm ausfüllen oder einzeln drucken · PDF, 2.3 MB",
-           "href": "assets/docs/Swiss-Ski_Skills-Check_F1-T2_Auswertungsvorlage.pdf"
+           "hint": "20 Seiten A5 in normaler Reihenfolge – am Bildschirm ausfüllen oder einzeln drucken · PDF, 1.2 MB (auf Deutsch)",
+           "href": "assets/docs/Swiss-Ski_Skills-Check_Off-Snow_F1-T2_Auswertungsvorlage.pdf"
+          }
+         ],
+         "note": "Auf My Swiss-Ski und in der Club App gibt es zusätzlich ein digitales Auswertungstool für die Skills-Checks."
+        },
+        {
+         "title": "Skills-Check On-Snow Ski Alpin F1–T2 · Auswertungsbüchlein",
+         "chips": [
+          "F1",
+          "F2",
+          "F3",
+          "T1",
+          "T2"
+         ],
+         "desc": "Ein Büchlein pro Athlet:in: alle On-Snow-Skills-Checks (Technik) Ski Alpin von Foundation 1 bis Talent 2 – mit Ampelbewertung für 4 Folgechecks pro Stufe und QR-Codes zu Videos und Kriterien auf LernFlink.",
+         "files": [
+          {
+           "label": "Büchlein-Druckvorlage",
+           "hint": "A4 quer, beidseitig drucken (Wenden an der kurzen Kante), in der Mitte falten → A5-Heft · PDF, 0.7 MB (auf Deutsch)",
+           "href": "assets/docs/Swiss-Ski_Skills-Check_On-Snow_Ski-Alpin_F1-T2_Buechlein-Druckvorlage.pdf"
+          },
+          {
+           "label": "Vorlage zum digitalen Ausfüllen",
+           "hint": "16 Seiten A5 in normaler Reihenfolge – am Bildschirm ausfüllen oder einzeln drucken · PDF, 0.7 MB (auf Deutsch)",
+           "href": "assets/docs/Swiss-Ski_Skills-Check_On-Snow_Ski-Alpin_F1-T2_Auswertungsvorlage.pdf"
           }
          ],
          "note": "Auf My Swiss-Ski und in der Club App gibt es zusätzlich ein digitales Auswertungstool für die Skills-Checks."

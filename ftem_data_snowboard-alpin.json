@@ -398,6 +398,10 @@
         {
          "text": "Riding Konzept",
          "href": "https://www.thatsnowsports.ch/riding-konzept-snowboard-alpin/"
+        },
+        {
+         "text": "Technikabgleich Snowboard Alpin",
+         "href": "https://snowsports.flink.host/s/bXDumI5l"
         }
        ]
       },
@@ -409,6 +413,10 @@
         {
          "text": "Riding Konzept",
          "href": "https://www.thatsnowsports.ch/riding-konzept-snowboard-alpin/"
+        },
+        {
+         "text": "Technikabgleich Snowboard Alpin",
+         "href": "https://snowsports.flink.host/s/bXDumI5l"
         }
        ]
       },
@@ -420,6 +428,10 @@
         {
          "text": "Riding Konzept",
          "href": "https://www.thatsnowsports.ch/riding-konzept-snowboard-alpin/"
+        },
+        {
+         "text": "Technikabgleich Snowboard Alpin",
+         "href": "https://snowsports.flink.host/s/bXDumI5l"
         }
        ]
       },
@@ -431,6 +443,10 @@
         {
          "text": "Riding Konzept",
          "href": "https://www.thatsnowsports.ch/riding-konzept-snowboard-alpin/"
+        },
+        {
+         "text": "Technikabgleich Snowboard Alpin",
+         "href": "https://snowsports.flink.host/s/bXDumI5l"
         }
        ]
       },
@@ -442,6 +458,10 @@
         {
          "text": "Riding Konzept",
          "href": "https://www.thatsnowsports.ch/riding-konzept-snowboard-alpin/"
+        },
+        {
+         "text": "Technikabgleich Snowboard Alpin",
+         "href": "https://snowsports.flink.host/s/bXDumI5l"
         }
        ]
       },
@@ -453,6 +473,10 @@
         {
          "text": "Riding Konzept",
          "href": "https://www.thatsnowsports.ch/riding-konzept-snowboard-alpin/"
+        },
+        {
+         "text": "Technikabgleich Snowboard Alpin",
+         "href": "https://snowsports.flink.host/s/bXDumI5l"
         }
        ]
       },
@@ -464,6 +488,10 @@
         {
          "text": "Riding Konzept",
          "href": "https://www.thatsnowsports.ch/riding-konzept-snowboard-alpin/"
+        },
+        {
+         "text": "Technikabgleich Snowboard Alpin",
+         "href": "https://snowsports.flink.host/s/bXDumI5l"
         }
        ]
       },
@@ -475,6 +503,10 @@
         {
          "text": "Riding Konzept",
          "href": "https://www.thatsnowsports.ch/riding-konzept-snowboard-alpin/"
+        },
+        {
+         "text": "Technikabgleich Snowboard Alpin",
+         "href": "https://snowsports.flink.host/s/bXDumI5l"
         }
        ]
       },
@@ -486,6 +518,10 @@
         {
          "text": "Riding Konzept",
          "href": "https://www.thatsnowsports.ch/riding-konzept-snowboard-alpin/"
+        },
+        {
+         "text": "Technikabgleich Snowboard Alpin",
+         "href": "https://snowsports.flink.host/s/bXDumI5l"
         }
        ]
       }
@@ -1384,10 +1420,36 @@
      "label": "",
      "segs": [
       {
-       "v": "Die Downloads für Trainer:innen werden zurzeit zusammengestellt und hier ergänzt.",
+       "v": "Die Downloads für Trainer:innen werden hier laufend ergänzt.",
        "from": 0,
        "to": 9,
-       "l": []
+       "l": [],
+       "dl": [
+        {
+         "title": "Skills-Check Off-Snow F1–T2 · Auswertungsbüchlein",
+         "chips": [
+          "F1",
+          "F2",
+          "F3",
+          "T1",
+          "T2"
+         ],
+         "desc": "Ein Büchlein pro Athlet:in: alle Off-Snow-Skills-Checks (Kraft, Ausdauer, Mobilität, Schnelligkeit) von Foundation 1 bis Talent 2 – mit Ampelbewertung für 4 Folgechecks pro Stufe und QR-Codes zu Videos und Kriterien auf LernFlink.",
+         "files": [
+          {
+           "label": "Büchlein-Druckvorlage",
+           "hint": "A4 quer, beidseitig drucken (Wenden an der kurzen Kante), in der Mitte falten → A5-Heft · PDF, 1.2 MB (auf Deutsch)",
+           "href": "assets/docs/Swiss-Ski_Skills-Check_Off-Snow_F1-T2_Buechlein-Druckvorlage.pdf"
+          },
+          {
+           "label": "Vorlage zum digitalen Ausfüllen",
+           "hint": "20 Seiten A5 in normaler Reihenfolge – am Bildschirm ausfüllen oder einzeln drucken · PDF, 1.2 MB (auf Deutsch)",
+           "href": "assets/docs/Swiss-Ski_Skills-Check_Off-Snow_F1-T2_Auswertungsvorlage.pdf"
+          }
+         ],
+         "note": "Auf My Swiss-Ski und in der Club App gibt es zusätzlich ein digitales Auswertungstool für die Skills-Checks."
+        }
+       ]
       }
      ]
     }
