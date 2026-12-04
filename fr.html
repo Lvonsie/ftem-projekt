@@ -2084,15 +2084,30 @@ function linkify(t){var d=document.createElement('div');d.textContent=t;var h=d.
 function addMsg(role,text,think){const d=document.createElement('div');d.className='cp-msg '+role+(think?' think':'');
   if(role==='a'&&!think)d.innerHTML=linkify(text);else d.textContent=text;
   cpMsgs.appendChild(d);cpMsgs.scrollTop=cpMsgs.scrollHeight;return d;}
+const _CST=['F1','F2','F3','T1','T2','T3','T4','E1','E2','M'];
+// Zelltext mit Zeilenumbruechen (textContent klebt Absaetze/Listenpunkte zusammen)
+function _cellTxt(el){let o='';(function w(n){if(n.nodeType===3){o+=n.nodeValue;return;}if(n.nodeType!==1)return;
+  const t=n.tagName;if(t==='BR'){o+='\n';return;}const blk=/^(P|LI|DIV|UL|OL|H[1-6]|TR)$/.test(t);
+  if(blk)o+='\n';if(t==='LI')o+='• ';n.childNodes.forEach(w);if(blk)o+='\n';})(el);
+  return o.split('\n').map(l=>l.replace(/\s+/g,' ').trim()).filter(Boolean).join(' / ');}
 function gatherChatContext(sec){
-  const parts=[];
+  const parts=['Format: Jede Zeile beginnt mit der Stufe bzw. dem Stufenbereich in eckigen Klammern, für den der Inhalt gilt (z.B. [T1–T2]). Inhalte nur für diese Stufen verwenden.'];
   sec.querySelectorAll('details.theme').forEach(t=>{
     const title=((t.querySelector('.tt')||{}).textContent||'').trim();if(title)parts.push('## '+title);
     t.querySelectorAll('.r').forEach(r=>{if(r.classList.contains('head'))return;
       const rl=r.querySelector('.rl');const label=(rl&&!rl.classList.contains('nolbl'))?rl.textContent.trim():'';
-      const seen=new Set();const txts=[];
-      r.querySelectorAll('.cell .cwrap').forEach(c=>{const x=c.textContent.trim();if(x&&x!=='–'&&!seen.has(x)){seen.add(x);txts.push(x);}});
-      if(txts.length){if(label)parts.push('### '+label);txts.forEach(x=>parts.push('- '+x));}
+      // Jede Zelle mit ihrer Stufe (bzw. ihrem Stufenbereich) beschriften, damit
+      // die KI Werte nie aus der Nachbarspalte uebernimmt. Gleicher Text in
+      // mehreren Zellen wird zusammengefasst, die Stufen bleiben erhalten.
+      const order=[];const byTxt=new Map();
+      r.querySelectorAll('.cell').forEach(cl=>{const c=cl.querySelector('.cwrap');if(!c)return;
+        const x=_cellTxt(c);if(!x||x==='–')return;
+        const a=+cl.dataset.from,b=+cl.dataset.to;
+        const st=(isNaN(a)||!_CST[a])?'':(_CST[a]+(b>a&&_CST[b]?'–'+_CST[b]:''));
+        if(!byTxt.has(x)){byTxt.set(x,[]);order.push(x);}
+        if(st)byTxt.get(x).push(st);});
+      if(order.length){if(label)parts.push('### '+label);
+        order.forEach(x=>{const st=byTxt.get(x);parts.push('- '+(st.length?'['+st.join(', ')+'] ':'')+x);});}
     });
   });
   let text=parts.join('\n');if(text.length>100000)text=text.slice(0,100000);
