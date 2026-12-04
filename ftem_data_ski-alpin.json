@@ -2199,6 +2199,20 @@
           }
          ],
          "note": "Auf My Swiss-Ski und in der Club App gibt es zusätzlich ein digitales Auswertungstool für die Skills-Checks."
+        },
+        {
+         "title": "Circuit Athletik",
+         "chips": [
+          "F1"
+         ],
+         "desc": "Off-Snow-Trainingseinheit für Kinder (ca. 55 Min.): Warm-up mit Metaphern-Laufen, Power-Circuit für Beinachsen- und Rumpfstabilität, Kraft und Gleichgewicht, Beweglichkeit und Cool-down – mit Ziel und Coaching-Hinweisen pro Übung.",
+         "files": [
+          {
+           "label": "Circuit Athletik (PDF)",
+           "hint": "A4, 13 Seiten · PDF, 2.7 MB (auf Deutsch)",
+           "href": "assets/docs/Swiss-Ski_Circuit-Athletik_F1_Off-Snow_DE.pdf"
+          }
+         ]
         }
        ]
       }
