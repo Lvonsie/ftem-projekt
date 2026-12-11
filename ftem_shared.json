@@ -12,52 +12,52 @@
    ],
    "rows": [
     {
-     "label": "Skills-Checks (SC) Mental",
+     "label": "Tool-Box (TB) Mental",
      "segs": [
       {
-       "v": "SC: Athleten:innen erzählen von einem Moment, auf den sie stolz sind.\n\nSC: Athleten:innen beschreiben ihre Emotionen in schwierigen Situationen (z.B. bei Fehler) anhand einer Ampel.\n\nRot: Ich bin wütend.\nGelb: Ich bin unsicher.\nGrün: Ich bin ruhig/fokussiert.",
+       "v": "TB1: Athleten:innen erzählen von einem Moment, auf den sie stolz sind.\n\nTB2: Athleten:innen beschreiben ihre Emotionen in schwierigen Situationen (z.B. bei Fehler) anhand einer Ampel.\n\nRot: Ich bin wütend.\nGelb: Ich bin unsicher.\nGrün: Ich bin ruhig/fokussiert.",
        "from": 0,
        "to": 1,
        "l": []
       },
       {
-       "v": "SC: Athleten:innen machen eine Aufgabe (z.B. Technikübung) mit Ablenkungen (z.B. Lärm): Fähigkeit testen, Konzentration zu halten.",
+       "v": "TB1: Athleten:innen machen eine Aufgabe (z.B. Technikübung) mit Ablenkungen (z.B. Lärm): Fähigkeit testen, Konzentration zu halten.",
        "from": 2,
        "to": 2,
        "l": []
       },
       {
-       "v": "SC 1: Athleten:innen formulieren ein kleines Ziel für das Training und erklären, warum es ihnen wichtig ist.\nSC 2: Simulierte Stresssituation (z.B Wettkampfsimulation). Kinder sollen bewusst Techniken (z.B. Atmung) einsetzen, um „grün“ zu erreichen.",
+       "v": "TB1: Athleten:innen formulieren ein kleines Ziel für das Training und erklären, warum es ihnen wichtig ist.\nTB2: Simulierte Stresssituation (z.B Wettkampfsimulation). Kinder sollen bewusst Techniken (z.B. Atmung) einsetzen, um „grün“ zu erreichen.",
        "from": 3,
        "to": 3,
        "l": []
       },
       {
-       "v": "SC: Athleten:innen beschreiben eine Bestleistung: „Wie hast du dich gefühlt?“: Merkmale des persönlichen optimalen Leistungszustand identifizieren und  anwenden.",
+       "v": "TB1: Athleten:innen beschreiben eine Bestleistung: „Wie hast du dich gefühlt?“: Merkmale des persönlichen optimalen Leistungszustand identifizieren und  anwenden.",
        "from": 4,
        "to": 4,
        "l": []
       },
       {
-       "v": "SC 1: Für jede Kategorie Prozessziele und Rangziele (später bewerten und anpassen).\nSC 2: Während z.B. Intervalltraining bewusst Atemtechniken nutzen, um Ruhe zu bewahren.\nSC 3: Vor einer Technikaufgabe den Ablauf mental durchspielen.",
+       "v": "TB1: Für jede Kategorie Prozessziele und Rangziele (später bewerten und anpassen).\nTB2: Während z.B. Intervalltraining bewusst Atemtechniken nutzen, um Ruhe zu bewahren.\nTB3: Vor einer Technikaufgabe den Ablauf mental durchspielen.",
        "from": 5,
        "to": 5,
        "l": []
       },
       {
-       "v": "SC 1: Für jede Kategorie Prozessziele und Rangziele (später bewerten und anpassen).\nSC 2: Bei einer schwierigen Aufgabe (z.B. Zeitdruck) positive Selbstgespräche anwenden.\nSC 3: Technikübung mit eingebauten Ablenkungen durchführen.",
+       "v": "TB1: Für jede Kategorie Prozessziele und Rangziele (später bewerten und anpassen).\nTB2: Bei einer schwierigen Aufgabe (z.B. Zeitdruck) positive Selbstgespräche anwenden.\nTB3: Technikübung mit eingebauten Ablenkungen durchführen.",
        "from": 6,
        "to": 6,
        "l": []
       },
       {
-       "v": "SC1: Vor dem Wettkampf eine etablierte mentale Aktivierungsroutine anwenden.\nSC2: Bei Drucksituationen gezielte Atemtechniken oder Selbstgespräche einsetzen.\nSC3: Nach einem Rückschlag den Fokus bewusst auf die nächste Aufgabe lenken.\nSC4: Eine bevorstehende Wettkampfsituation gezielt visualisieren.",
+       "v": "TB1: Vor dem Wettkampf eine etablierte mentale Aktivierungsroutine anwenden.\nTB2: Bei Drucksituationen gezielte Atemtechniken oder Selbstgespräche einsetzen.\nTB3: Nach einem Rückschlag den Fokus bewusst auf die nächste Aufgabe lenken.\nTB4: Eine bevorstehende Wettkampfsituation gezielt visualisieren.",
        "from": 7,
        "to": 8,
        "l": []
       },
       {
-       "v": "SC1: Vor dem Wettkampf eine etablierte mentale Aktivierungsroutine anwenden.\nSC2: Bei Drucksituationen gezielte Atemtechniken oder Selbstgespräche einsetzen.\nSC3: Nach einem Rückschlag den Fokus bewusst auf die nächste Aufgabe lenken.\nSC4: Eine bevorstehende Wettkampfsituation gezielt visualisieren.",
+       "v": "TB1: Vor dem Wettkampf eine etablierte mentale Aktivierungsroutine anwenden.\nTB2: Bei Drucksituationen gezielte Atemtechniken oder Selbstgespräche einsetzen.\nTB3: Nach einem Rückschlag den Fokus bewusst auf die nächste Aufgabe lenken.\nTB4: Eine bevorstehende Wettkampfsituation gezielt visualisieren.",
        "from": 9,
        "to": 9,
        "l": []
