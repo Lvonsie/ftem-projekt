@@ -1401,7 +1401,7 @@
      "label": "Tool-Box (TB) Ernährung",
      "segs": [
       {
-       "v": "TB1: Kinder schätzen, wie viel sie pro Training trinken sollten und überprüfen es (z.B. durch Markierungen an der Trinkflasche).\n\nTB2: Kinder prüfen selbstständig, ob alle wichtigen Items dabei sind (Taschencheck).",
+       "v": "TB1: Kinder schätzen, wie viel sie pro Training trinken sollten und überprüfen es (z.B. durch Markierungen an der Trinkflasche).\nTB2: Kinder prüfen selbstständig, ob alle wichtigen Items dabei sind (Taschencheck).",
        "from": 0,
        "to": 2,
        "l": []
@@ -1425,19 +1425,19 @@
        "l": []
       },
       {
-       "v": "TB1: Ernährung und Hydration unter Wettkampfbedingungen testen (z.B. Gels, isotonische Getränke während Belastung).\n\nTB2: Flüssigkeitsverlust, Energiebedarf und Regeneration dokumentieren und auswerten.",
+       "v": "TB1: Ernährung und Hydration unter Wettkampfbedingungen testen (z.B. Gels, isotonische Getränke während Belastung).\nTB2: Flüssigkeitsverlust, Energiebedarf und Regeneration dokumentieren und auswerten.",
        "from": 6,
        "to": 6,
        "l": []
       },
       {
-       "v": "TB1: Etablierte Ernährungs- und Hydrationsstrategie für Training und Wettkampf.",
+       "v": "TB1: Eigene Ernährungs- und Hydrationsstrategie für Training und Wettkampf festgelegt haben.",
        "from": 7,
        "to": 8,
        "l": []
       },
       {
-       "v": "TB1: Etablierte Ernährungs- und Hydrationsstrategie für Training und Wettkampf.",
+       "v": "TB1: Eigene Ernährungs- und Hydrationsstrategie für Training und Wettkampf festgelegt haben.",
        "from": 9,
        "to": 9,
        "l": []
@@ -1616,13 +1616,13 @@
        "l": []
       },
       {
-       "v": "TB1: Etablierte Ernährungs- und Hydrationsstrategie für Training und Wettkampf.",
+       "v": "TB1: Eigene Ernährungs- und Hydrationsstrategie für Training und Wettkampf festgelegt haben.",
        "from": 7,
        "to": 8,
        "l": []
       },
       {
-       "v": "TB1: Etablierte Ernährungs- und Hydrationsstrategie für Training und Wettkampf.",
+       "v": "TB1: Eigene Ernährungs- und Hydrationsstrategie für Training und Wettkampf festgelegt haben.",
        "from": 9,
        "to": 9,
        "l": []
