@@ -417,46 +417,46 @@
    ],
    "rows": [
     {
-     "label": "Skills-Checks (SC) Schlaf",
+     "label": "Tool-Box (TB) Schlaf",
      "segs": [
       {
-       "v": "SC: Fragen an die Kinder: Wie viele Stunden Schlaf brauchen wir? Was hilft uns besser zu schlafen?",
+       "v": "TB1: Fragen an die Kinder: Wie viele Stunden Schlaf brauchen wir? Was hilft uns besser zu schlafen?",
        "from": 0,
        "to": 2,
        "l": []
       },
       {
-       "v": "SC: Eine Woche lang Schlafdauer und wie sie sich am nächsten Tag fühlen dokumentieren.",
+       "v": "TB1: Eine Woche lang Schlafdauer und wie sie sich am nächsten Tag fühlen dokumentieren.",
        "from": 3,
        "to": 3,
        "l": []
       },
       {
-       "v": "SC: Vor dem Schlafen Atemtechniken oder progressive Muskelrelaxation (PMR) ausprobieren.",
+       "v": "TB1: Vor dem Schlafen Atemtechniken oder progressive Muskelrelaxation (PMR) ausprobieren.",
        "from": 4,
        "to": 4,
        "l": []
       },
       {
-       "v": "SC 1: Schlafdauer und Qualität eine Woche lang dokumentieren, zusammen mit der Trainingsleistung.\nSC 2: Abendroutinen reflektieren und Anpassungen vornehmen.",
+       "v": "TB1: Schlafdauer und Qualität eine Woche lang dokumentieren, zusammen mit der Trainingsleistung.\nTB2: Abendroutinen reflektieren und Anpassungen vornehmen.",
        "from": 5,
        "to": 5,
        "l": []
       },
       {
-       "v": "SC 1: Plan für Schlaf- und Essenszeiten vor einem Wettkampf erstellen und umsetzen.\nSC 2: Gedanken vor dem Schlaf „parken“, z.B. durch Aufschreiben oder Atemübungen (Grübelstopp)",
+       "v": "TB1: Plan für Schlaf- und Essenszeiten vor einem Wettkampf erstellen und umsetzen.\nTB2: Gedanken vor dem Schlaf „parken“, z.B. durch Aufschreiben oder Atemübungen (Grübelstopp).",
        "from": 6,
        "to": 6,
        "l": []
       },
       {
-       "v": "SC: Etablierte Schlafroutine für Training und Wettkampf.",
+       "v": "TB1: Eigene Schlafroutine für Training und Wettkampf festgelegt haben.",
        "from": 7,
        "to": 8,
        "l": []
       },
       {
-       "v": "SC: Etablierte Schlafroutine für Training und Wettkampf.",
+       "v": "TB1: Eigene Schlafroutine für Training und Wettkampf festgelegt haben.",
        "from": 9,
        "to": 9,
        "l": []
@@ -478,7 +478,7 @@
        "to": 4,
        "l": [
         {
-         "text": "Gesundheit & Entwicklung T1-M",
+         "text": "Schlaf im Schneesport",
          "href": "https://snowsports.flink.host/s/57HHXkh9/"
         }
        ]
@@ -489,7 +489,7 @@
        "to": 6,
        "l": [
         {
-         "text": "Gesundheit & Entwicklung T1-M",
+         "text": "Schlaf im Schneesport",
          "href": "https://snowsports.flink.host/s/57HHXkh9/"
         }
        ]
@@ -500,7 +500,7 @@
        "to": 8,
        "l": [
         {
-         "text": "Gesundheit & Entwicklung T1-M",
+         "text": "Schlaf im Schneesport",
          "href": "https://snowsports.flink.host/s/57HHXkh9/"
         }
        ]
@@ -511,7 +511,7 @@
        "to": 9,
        "l": [
         {
-         "text": "Gesundheit & Entwicklung T1-M",
+         "text": "Schlaf im Schneesport",
          "href": "https://snowsports.flink.host/s/57HHXkh9/"
         }
        ]
